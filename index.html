@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Professor Virtue — Academic Chatbot</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <div class="scene">
+    <div class="overlay"></div>
+    <main class="chat-container">
+      <header class="chat-header">
+        <div class="logo" style="font-family: 'Inter'">
+          <img src="images/Tsinelas-EarnsAI.gif" alt="Professor Virtue Avatar" class="bot-avatar">
+          <h1 style="font-weight: 600;" >Nelas AI</h1>
+        </div>
+        <p class="tagline">Your best companion in JavaScript.</p>
+      </header>
+
+      <section id="messages" class="messages" aria-live="polite">
+        <div class="msg bot">
+          'Sup, G. I am Nelas. How can I help you with JavaScript?
+        </div>
+      </section>
+
+      <div class="suggestions">
+        <button class="suggest-btn">Teach me JS basics</button>
+        <button class="suggest-btn">Let's play a mini game</button>
+        <button class="suggest-btn">Explain async/await</button>
+        <button class="suggest-btn">What’s DOM manipulation?</button>
+        <button class="suggest-btn">Show a JS trick</button>
+      </div>
+
+      <form id="chatForm" class="chat-form" autocomplete="off">
+        <input id="userInput" type="text" placeholder="Send your question, My G..." />
+        <button type="submit" id="sendBtn">Send</button>
+      </form>
+    </main>
+    <div class="floating-leaves" aria-hidden="true"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
